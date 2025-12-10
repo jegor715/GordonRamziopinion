@@ -1,0 +1,79 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4; /* Светло-серый фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #cc0000; /* Красный, как огонь */
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+#userInput {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    resize: none; /* Запрещаем изменение размера пользователем */
+    box-sizing: border-box; /* Важно, чтобы паддинги не увеличивали общую ширину */
+    font-size: 1em;
+}
+
+#ramseyButton {
+    background-color: #cc0000;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#ramseyButton:hover {
+    background-color: #a00000;
+}
+
+#resultContainer {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #ffeaea; /* Очень светло-красный фон для результата */
+    border: 1px solid #cc0000;
+    border-radius: 5px;
+    min-height: 50px; /* Чтобы контейнер не схлопнулся */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#ramseyOutput {
+    color: #333;
+    font-style: italic;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+
